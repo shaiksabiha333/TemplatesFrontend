@@ -25,7 +25,10 @@ app.use(
 app.get("/", (req, res) => {
   res.send("MailNova Backend Running");
 });
-
+// Add this API route
+app.get("/api/users", (req, res) => {
+  res.json([{ name: "Sabiha" }]);
+});
 // Start Server
 const PORT = process.env.PORT || 5000;
 
